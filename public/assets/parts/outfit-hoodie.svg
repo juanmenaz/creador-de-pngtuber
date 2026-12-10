@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 680" width="380" height="680">
+  <!-- Anime Oversized Gamer Hoodie + Matching Shorts (grayscale cel-shaded) -->
+  <g stroke="#141414" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Matching Shorts -->
+    <path d="M74,445 L306,445 L322,638 L210,638 L190,548 L170,638 L58,638 Z" fill="#cfd5e0"/>
+    <!-- Main torso hoodie -->
+    <path d="M58,82 C102,66 146,66 190,72 C234,66 278,66 322,82 L344,198 L304,212 L310,468 C258,492 122,492 70,468 L76,212 L36,198 Z" fill="#f1f3f6"/>
+    <!-- Bottom ribbed hem -->
+    <path d="M70,446 C122,468 258,468 310,446 L310,480 C258,502 122,502 70,480 Z" fill="#d8dde6"/>
+    <!-- Kangaroo pocket -->
+    <path d="M112,330 L268,330 L284,422 C230,434 150,434 96,422 Z" fill="#e2e6ee"/>
+    <!-- Hood collar front -->
+    <path d="M116,74 C145,126 235,126 264,74 C274,106 246,144 190,146 C134,144 106,106 116,74 Z" fill="#e6e9ef"/>
+    <!-- Drawstrings -->
+    <path d="M164,136 C160,178 156,218 158,248" fill="none" stroke="#141414" stroke-width="5"/>
+    <path d="M216,136 C220,178 224,218 222,248" fill="none" stroke="#141414" stroke-width="5"/>
+    <circle cx="158" cy="251" r="6" fill="#d8dde6"/>
+    <circle cx="222" cy="251" r="6" fill="#d8dde6"/>
+    <path d="M102,222 C115,244 128,258 146,266" fill="none" stroke="#9ea6b5" stroke-width="4"/>
+    <path d="M278,222 C265,244 252,258 234,266" fill="none" stroke="#9ea6b5" stroke-width="4"/>
+  </g>
+</svg>

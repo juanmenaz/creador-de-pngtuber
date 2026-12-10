@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320">
+  <!-- Anime Cat-Ear Gaming Headphones -->
+  <g stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Cat ears on band -->
+    <polygon points="82,96 66,22 140,68" fill="#eceff4"/>
+    <polygon points="88,82 78,42 122,70" fill="#cfd5e0"/>
+    <polygon points="278,96 294,22 220,68" fill="#eceff4"/>
+    <polygon points="272,82 282,42 238,70" fill="#cfd5e0"/>
+    <!-- Headband -->
+    <path d="M46,195 C46,66 314,66 314,195" fill="none" stroke="#141414" stroke-width="26"/>
+    <path d="M46,195 C46,66 314,66 314,195" fill="none" stroke="#e5e9f0" stroke-width="15"/>
+    <!-- Earcups -->
+    <rect x="20" y="162" width="44" height="98" rx="20" fill="#f2f4f8"/>
+    <rect x="296" y="162" width="44" height="98" rx="20" fill="#f2f4f8"/>
+    <rect x="30" y="182" width="16" height="58" rx="8" fill="#c5ccd8"/>
+    <rect x="314" y="182" width="16" height="58" rx="8" fill="#c5ccd8"/>
+  </g>
+</svg>

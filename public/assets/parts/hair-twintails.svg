@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" width="560" height="480">
+  <!-- Anime Twin-tails (grayscale cel-shaded) -->
+  <g stroke="#141414" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Left tail -->
+    <path d="M168,125 C92,115 35,205 28,335 C25,392 52,440 84,458 C78,415 88,365 110,330 C105,375 115,420 138,445 C148,382 152,295 162,220 Z" fill="#e8ebf0"/>
+    <!-- Right tail -->
+    <path d="M392,125 C468,115 525,205 532,335 C535,392 508,440 476,458 C482,415 472,365 450,330 C455,375 445,420 422,445 C412,382 408,295 398,220 Z" fill="#e8ebf0"/>
+    <!-- Hair ties -->
+    <ellipse cx="164" cy="135" rx="18" ry="26" transform="rotate(-18 164 135)" fill="#b8bec9"/>
+    <ellipse cx="396" cy="135" rx="18" ry="26" transform="rotate(18 396 135)" fill="#b8bec9"/>
+    <!-- Main bangs & crown -->
+    <path d="M166,215 C154,95 210,34 280,34 C350,34 406,95 394,215 C386,260 378,298 364,330 C358,278 358,215 348,160 L330,210 L314,154 L296,218 L280,162 L262,216 L246,154 L230,210 L212,160 C202,215 202,278 196,330 C182,298 174,260 166,215 Z" fill="#f6f7f9"/>
+    <path d="M210,118 C242,92 318,92 350,118" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.85"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540">
+  <!-- Anime Demon / Dragon Bat Wings -->
+  <g stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Left Wing -->
+    <path d="M398,265 C315,155 185,55 42,68 C95,148 82,218 40,285 C120,270 155,318 148,388 C218,345 268,378 272,445 C325,392 365,355 402,330 Z" fill="#c9cfd9"/>
+    <path d="M395,270 C295,155 178,72 48,72 M388,286 C275,215 152,218 48,282 M386,306 C295,288 212,315 150,384" fill="none" stroke="#141414" stroke-width="5"/>
+    <!-- Right Wing -->
+    <path d="M522,265 C605,155 735,55 878,68 C825,148 838,218 880,285 C800,270 765,318 772,388 C702,345 652,378 648,445 C595,392 555,355 518,330 Z" fill="#c9cfd9"/>
+    <path d="M525,270 C625,155 742,72 872,72 M532,286 C645,215 768,218 872,282 M534,306 C625,288 708,315 770,384" fill="none" stroke="#141414" stroke-width="5"/>
+  </g>
+</svg>

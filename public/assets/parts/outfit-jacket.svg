@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 680" width="380" height="680">
+  <!-- Anime Cyber Techwear Jacket + Cargo Shorts -->
+  <g stroke="#141414" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Cargo Shorts -->
+    <path d="M74,442 L306,442 L322,646 L212,646 L190,552 L168,646 L58,646 Z" fill="#c3cad6"/>
+    <!-- Inner sleek shirt -->
+    <path d="M110,64 L270,64 L292,462 L88,462 Z" fill="#d5dae3"/>
+    <!-- High tech collar -->
+    <path d="M108,32 L272,32 L286,98 L190,126 L94,98 Z" fill="#c4cbd6"/>
+    <!-- Left & Right open jacket panels covering shoulders -->
+    <path d="M44,74 L142,64 L156,470 L66,460 L76,214 L26,196 Z" fill="#f2f4f8"/>
+    <path d="M336,74 L238,64 L224,470 L314,460 L304,214 L354,196 Z" fill="#f2f4f8"/>
+    <!-- Techwear chest straps & buckles -->
+    <rect x="82" y="176" width="216" height="20" rx="5" fill="#aeb6c4"/>
+    <rect x="168" y="170" width="44" height="32" rx="6" fill="#e5e8ee"/>
+    <!-- Tech pockets -->
+    <path d="M84,292 L142,292 L142,372 L80,372 Z" fill="#dfe3ec"/>
+    <path d="M238,292 L296,292 L300,372 L238,372 Z" fill="#dfe3ec"/>
+    <!-- Belt / Waist hem -->
+    <rect x="82" y="422" width="216" height="24" rx="4" fill="#b8c0cd"/>
+  </g>
+</svg>

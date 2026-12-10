@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" width="420" height="280">
+  <!-- Anime Witch Hat -->
+  <g stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Brim -->
+    <ellipse cx="210" cy="215" rx="188" ry="44" fill="#d9dee7"/>
+    <!-- Cone -->
+    <path d="M108,208 C126,115 178,24 258,18 C242,68 272,118 312,208 C252,226 168,226 108,208 Z" fill="#eef1f6"/>
+    <!-- Ribbon band + buckle -->
+    <path d="M114,186 C172,206 248,206 306,186 L312,208 C250,228 170,228 108,208 Z" fill="#b9c1cf"/>
+    <rect x="192" y="190" width="36" height="28" rx="4" fill="#f7f8fa"/>
+  </g>
+</svg>

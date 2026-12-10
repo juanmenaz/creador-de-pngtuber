@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" width="400" height="620">
+  <!-- Anime Academy Blazer + Pleated Skirt -->
+  <g stroke="#141414" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Pleated Skirt -->
+    <path d="M102,380 L298,380 L345,585 C265,606 135,606 55,585 Z" fill="#dce0e8"/>
+    <path d="M142,382 L118,592 M182,382 L175,598 M218,382 L225,598 M258,382 L282,592" fill="none" stroke="#141414" stroke-width="4"/>
+    <!-- White dress shirt -->
+    <path d="M126,76 L274,76 L290,390 L110,390 Z" fill="#ffffff"/>
+    <!-- Blazer Jacket -->
+    <path d="M68,94 L148,76 L200,210 L252,76 L332,94 L348,205 L312,216 L310,415 C255,432 145,432 90,415 L88,216 L52,205 Z" fill="#e9ecf2"/>
+    <!-- Lapels -->
+    <path d="M148,76 L194,205 L128,170 L142,138 Z" fill="#d7dce6"/>
+    <path d="M252,76 L206,205 L272,170 L258,138 Z" fill="#d7dce6"/>
+    <!-- Ribbon / Tie -->
+    <polygon points="186,120 214,120 222,235 200,256 178,235" fill="#c3cad7"/>
+    <!-- Buttons -->
+    <circle cx="200" cy="295" r="7" fill="#b4bcc9"/>
+    <circle cx="200" cy="345" r="7" fill="#b4bcc9"/>
+  </g>
+</svg>

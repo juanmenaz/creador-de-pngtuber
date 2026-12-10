@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560">
+  <!-- Anime Angel Wings (Symmetrical pair, grayscale cel-shaded) -->
+  <g stroke="#141414" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Left Wing -->
+    <path d="M395,250 C295,110 140,35 32,75 C82,135 55,195 22,235 C86,245 78,300 48,340 C118,342 128,395 112,438 C186,422 225,455 232,492 C310,452 355,390 398,325 Z" fill="#f5f7fa"/>
+    <path d="M380,268 C290,160 175,115 88,135 M372,290 C282,222 176,205 105,235 M365,310 C285,288 195,305 140,342 M368,328 C302,345 235,382 205,420" fill="none" stroke="#b9c0cc" stroke-width="5"/>
+    <!-- Right Wing -->
+    <path d="M525,250 C625,110 780,35 888,75 C838,135 865,195 898,235 C834,245 842,300 872,340 C802,342 792,395 808,438 C734,422 695,455 688,492 C610,452 565,390 522,325 Z" fill="#f5f7fa"/>
+    <path d="M540,268 C630,160 745,115 832,135 M548,290 C638,222 744,205 815,235 M555,310 C635,288 725,305 780,342 M552,328 C618,345 685,382 715,420" fill="none" stroke="#b9c0cc" stroke-width="5"/>
+  </g>
+</svg>

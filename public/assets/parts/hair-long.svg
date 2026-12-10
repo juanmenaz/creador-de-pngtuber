@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" width="420" height="560">
+  <!-- Long flowing anime hair (grayscale cel-shaded for multiply tint) -->
+  <g stroke="#141414" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Back hair mass -->
+    <path d="M90,140 C55,260 45,420 75,540 C125,525 145,465 155,390 L265,390 C275,465 295,525 345,540 C375,420 365,260 330,140 Z" fill="#cfd4dc"/>
+    <path d="M88,160 C65,280 62,425 90,520 C120,490 135,430 142,360 L278,360 C285,430 300,490 330,520 C358,425 355,280 332,160 Z" fill="#e5e8ee"/>
+    <!-- Top crown & bangs -->
+    <path d="M92,200 C82,82 142,26 210,26 C278,26 338,82 328,200 C318,248 310,335 335,435 C308,420 288,365 282,270 C280,210 278,162 272,140 L256,196 L240,140 L224,205 L210,148 L192,202 L175,140 L158,195 L144,142 C138,168 138,215 136,272 C130,365 112,420 85,435 C110,335 102,248 92,200 Z" fill="#f5f6f8"/>
+    <!-- Highlight & subtle shade lines -->
+    <path d="M138,112 C168,86 252,86 282,112" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.85"/>
+    <path d="M175,56 C188,82 195,112 198,142" fill="none" stroke="#141414" stroke-width="3"/>
+    <path d="M245,56 C232,82 225,112 222,142" fill="none" stroke="#141414" stroke-width="3"/>
+  </g>
+</svg>

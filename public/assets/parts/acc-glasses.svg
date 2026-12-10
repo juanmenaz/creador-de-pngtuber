@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" width="300" height="120">
+  <!-- Anime Round Glasses -->
+  <g fill="none" stroke="#141414" stroke-width="6" stroke-linecap="round">
+    <circle cx="88" cy="60" r="44" fill="#ffffff" fill-opacity="0.18"/>
+    <circle cx="212" cy="60" r="44" fill="#ffffff" fill-opacity="0.18"/>
+    <path d="M132,58 C142,50 158,50 168,58"/>
+    <path d="M22,52 L44,56 M256,56 L278,52"/>
+  </g>
+</svg>

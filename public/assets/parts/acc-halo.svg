@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 90" width="280" height="90">
+  <!-- Celestial Halo -->
+  <g>
+    <ellipse cx="140" cy="45" rx="112" ry="26" fill="none" stroke="#141414" stroke-width="16"/>
+    <ellipse cx="140" cy="45" rx="112" ry="26" fill="none" stroke="#f8fafc" stroke-width="9"/>
+  </g>
+</svg>
